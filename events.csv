@@ -1,0 +1,290 @@
+id,name_tr,name_en,type,type_tr,year,sultan_no,sultan_tr,sultan_en,lat,lon,opponent_tr,opponent_en,source_url
+0,Koyunhisar,Battle of Bapheus,battle,savaş,1302,1,Osman Gazi,Osman I,40.72,29.52,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/osman-i
+1,Bursa'nın fethi,Siege of Bursa,siege,kuşatma,1326,2,Orhan Gazi,Orhan,40.18,29.06,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/bursa
+2,Pelekanon (Maltepe),Battle of Pelekanon,battle,savaş,1329,2,Orhan Gazi,Orhan,40.78,29.38,Doğu Roma (Bizans) İmparatorluğu (III. Andronikos),Eastern Roman (Byzantine) Empire (Andronikos III),https://islamansiklopedisi.org.tr/orhan
+3,İznik'in fethi,Siege of Nicaea (1328–1331),siege,kuşatma,1331,2,Orhan Gazi,Orhan,40.43,29.72,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/iznik
+4,Doğu Roma (Bizans)'la Kantakuzenos ittifakı,Kantakouzenos alliance with the Eastern Roman Empire (Byzantium),treaty,antlaşma,1346,2,Orhan Gazi,Orhan,41.07,28.25,,,https://islamansiklopedisi.org.tr/orhan
+5,Gelibolu'ya geçiş,Capture of Gallipoli (1354),campaign,sefer,1354,2,Orhan Gazi,Orhan,40.41,26.67,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/gelibolu
+6,"Doğu Roma (Bizans), Sırp ve Bulgar beyleriyle tâbiiyet ve vergi antlaşmaları","Vassalage and tribute agreements with Eastern Roman (Byzantine), Serbian and Bulgarian lords",treaty,antlaşma,,3,I. Murad,Murad I,,,,,
+7,Sırpsındığı,Battle of Sırpsındığı,battle,savaş,1364,3,I. Murad,Murad I,41.72,26.55,Sırp–Bulgar–Macar–Eflak ittifakı,Serbian–Bulgarian–Hungarian–Wallachian alliance,https://islamansiklopedisi.org.tr/murad-i
+8,Edirne'nin alınışı,Capture of Adrianople,siege,kuşatma,1369,3,I. Murad,Murad I,41.68,26.56,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/edirne
+9,Çirmen,Battle of Maritsa,battle,savaş,1371,3,I. Murad,Murad I,41.52,26.37,Sırp despotlukları (Uglješa ve Vukašin),Serbian despotates (Uglješa and Vukašin),https://islamansiklopedisi.org.tr/murad-i
+203,Frenkyazısı Savaşı,Battle of Frenkyazısı,battle,savaş,1386,3,I. Murad,Murad I,37.9,32.45,Karamanoğulları Beyliği,Karamanid Beylik,https://islamansiklopedisi.org.tr/murad-i
+204,Selanik'in ilk alınışı,Siege of Thessalonica (1383–1387),siege,kuşatma,1387,3,I. Murad,Murad I,40.64,22.94,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/selanik
+205,Bileća Savaşı,Battle of Bileća,battle,savaş,1388,3,I. Murad,Murad I,42.87,18.43,Bosna Krallığı,Kingdom of Bosnia,https://islamansiklopedisi.org.tr/murad-i
+10,I. Kosova,Battle of Kosovo,battle,savaş,1389,4,I. Bayezid,Bayezid I,42.65,21.12,Sırp–Bosna–Arnavut ittifakı (Lazar Hrebeljanović),Serbian–Bosnian–Albanian alliance (Lazar Hrebeljanović),https://islamansiklopedisi.org.tr/kosova-savaslari
+206,Kırkdilim Savaşı,Battle of Kırkdilim,battle,savaş,1392,4,I. Bayezid,Bayezid I,40.7,34.75,Kadı Burhâneddin Devleti,State of Kadı Burhaneddin,https://islamansiklopedisi.org.tr/corum
+207,Tırnova'nın fethi,Siege of Tarnovo,siege,kuşatma,1393,4,I. Bayezid,Bayezid I,43.08,25.63,Tırnova Bulgar Çarlığı,Tsardom of Tarnovo,https://islamansiklopedisi.org.tr/bayezid-i
+208,İstanbul kuşatması (1394–1402),Siege of Constantinople (1394–1402),siege,kuşatma,1394,4,I. Bayezid,Bayezid I,41.01,28.96,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/bayezid-i
+11,Rovine,Battle of Rovine,battle,savaş,1395,4,I. Bayezid,Bayezid I,44.6,23.8,Eflak Voyvodalığı (Mircea),Principality of Wallachia (Mircea),https://islamansiklopedisi.org.tr/bayezid-i
+12,Niğbolu,Battle of Nicopolis,battle,savaş,1396,4,I. Bayezid,Bayezid I,43.7,24.89,"Haçlı ordusu (Macaristan, Fransa, Burgonya, Almanya)","Crusader army (Hungary, France, Burgundy, Germany)",https://islamansiklopedisi.org.tr/nigbolu-savasi
+14,Ankara Savaşı,Battle of Ankara,battle,savaş,1402,4,I. Bayezid,Bayezid I,40.2,33,Timur İmparatorluğu,Timurid Empire,https://islamansiklopedisi.org.tr/ankara-savasi
+15,Doğu Roma (Bizans) ve Karaman ile sulh antlaşmaları,Peace agreements with the Eastern Roman Empire (Byzantium) and Karaman,treaty,antlaşma,,5,I. Mehmed,Mehmed I,,,,,
+16,Çamurlu,Battle of Çamurlu,battle,savaş,1413,5,I. Mehmed,Mehmed I,42.34,23.56,Musa Çelebi (taht kavgası),Musa Çelebi (succession struggle),https://islamansiklopedisi.org.tr/musa-celebi
+135,Gelibolu Deniz Savaşı,Battle of Gallipoli (1416),naval battle,deniz savaşı,1416,5,I. Mehmed,Mehmed I,40.41,26.67,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/mehmed-i
+158,Şeyh Bedreddin İsyanı,Revolt of Sheikh Bedreddin,revolt,isyan,1416,5,I. Mehmed,Mehmed I,,,Şeyh Bedreddin ve müritleri,Sheikh Bedreddin and his followers,https://islamansiklopedisi.org.tr/bedreddin-simavi
+17,Venedik'le barış,Peace with Venice,treaty,antlaşma,1419,5,I. Mehmed,Mehmed I,,,,,https://islamansiklopedisi.org.tr/venedik
+159,Düzmece Mustafa İsyanı,Revolt of Mustafa the Pretender,revolt,isyan,1421,6,II. Murad,Murad II,,,Mustafa Çelebi (Düzmece Mustafa),Mustafa Çelebi (“Düzmece Mustafa”),https://islamansiklopedisi.org.tr/mustafa-celebi-duzme
+209,İstanbul kuşatması (1422),Siege of Constantinople (1422),siege,kuşatma,1422,6,II. Murad,Murad II,41.01,28.96,Doğu Roma (Bizans) İmparatorluğu,Eastern Roman (Byzantine) Empire,https://islamansiklopedisi.org.tr/murad-ii
+210,Güvercinlik kuşatması,Siege of Golubac,siege,kuşatma,1428,6,II. Murad,Murad II,44.65,21.63,Macar Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/murad-ii
+18,Selanik'in fethi,Siege of Thessalonica (1422–1430),siege,kuşatma,1430,6,II. Murad,Murad II,40.64,22.94,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/selanik
+211,Semendire'nin ilk fethi,Siege of Smederevo (1439),siege,kuşatma,1439,6,II. Murad,Murad II,44.66,20.93,Sırp Despotluğu,Serbian Despotate,https://islamansiklopedisi.org.tr/murad-ii
+212,Belgrad kuşatması (1440),Siege of Belgrade (1440),siege,kuşatma,1440,6,II. Murad,Murad II,44.82,20.46,Macar Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/murad-ii
+213,Yalomiça bozgunu,Battle of the Ialomița,battle,savaş,1442,6,II. Murad,Murad II,44.95,25.55,Macar Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/murad-ii
+160,İskender Bey İsyanı,Revolt of Skanderbeg,revolt,isyan,1443,6,II. Murad,Murad II,,,İskender Bey ve Arnavut beyleri,Skanderbeg and the Albanian lords,https://islamansiklopedisi.org.tr/iskender-bey
+214,İzladi Savaşı (Uzun Sefer),Battle of Zlatitsa,battle,savaş,1443,6,II. Murad,Murad II,42.7,24.11,Macar Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/murad-ii
+19,Varna,Battle of Varna,battle,savaş,1444,7,II. Mehmed,Mehmed II,43.21,27.92,"Macar–Leh Haçlı ordusu (Hunyadi, Ladislas)","Hungarian–Polish crusade (Hunyadi, Władysław)",https://islamansiklopedisi.org.tr/murad-ii
+20,Edirne-Segedin Antlaşması,Peace of Szeged,treaty,antlaşma,1444,6,II. Murad,Murad II,41.68,26.56,,,https://islamansiklopedisi.org.tr/murad-ii
+215,Heksamilion (Germe) seferi,Siege of the Hexamilion Wall (1446),campaign,sefer,1446,6,II. Murad,Murad II,37.92,22.98,Mora Despotluğu,Despotate of the Morea,https://islamansiklopedisi.org.tr/murad-ii
+21,II. Kosova,Battle of Kosovo (1448),battle,savaş,1448,6,II. Murad,Murad II,42.65,21.12,Macaristan Krallığı (Hunyadi János),Kingdom of Hungary (John Hunyadi),https://islamansiklopedisi.org.tr/kosova-savaslari
+216,Akçahisar kuşatması (1450),Siege of Krujë (1450),siege,kuşatma,1450,6,II. Murad,Murad II,41.51,19.79,İskender Bey'in kuvvetleri,Forces of Skanderbeg,https://islamansiklopedisi.org.tr/murad-ii
+22,Cenevizlilerle ticaret düzenlemeleri,Trade arrangements with the Genoese,treaty,antlaşma,,7,II. Mehmed,Mehmed II,,,,,
+23,İstanbul'un Fethi,Fall of Constantinople,siege,kuşatma,1453,7,II. Mehmed,Mehmed II,41.01,28.98,Doğu Roma (Bizans) İmparatorluğu (XI. Konstantin),Eastern Roman (Byzantine) Empire (Constantine XI),https://islamansiklopedisi.org.tr/mehmed-ii
+217,Belgrad kuşatması (1456),Siege of Belgrade (1456),siege,kuşatma,1456,7,II. Mehmed,Mehmed II,44.82,20.46,Macar Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/mehmed-ii
+218,Semendire'nin fethi (1459),Siege of Smederevo (1459),siege,kuşatma,1459,7,II. Mehmed,Mehmed II,44.66,20.93,Sırp Despotluğu,Serbian Despotate,https://islamansiklopedisi.org.tr/mehmed-ii
+24,Mora seferleri,Ottoman conquest of the Morea,campaign,sefer,1460,7,II. Mehmed,Mehmed II,37.5,22.4,Mora Despotluğu (Paleologos hanedanı),Despotate of the Morea (Palaiologos dynasty),https://islamansiklopedisi.org.tr/mehmed-ii
+25,Trabzon'un fethi,Siege of Trebizond (1461),siege,kuşatma,1461,7,II. Mehmed,Mehmed II,41,39.72,Trabzon Rum İmparatorluğu,Empire of Trebizond,https://islamansiklopedisi.org.tr/trabzon
+219,Candaroğulları'nın ilhakı (Sinop),Ottoman annexation of Sinop,event,olay,1461,7,II. Mehmed,Mehmed II,42.02,35.15,Candaroğulları Beyliği,Candarid Beylik,https://islamansiklopedisi.org.tr/sinop
+220,Midilli'nin fethi,Ottoman conquest of Lesbos,siege,kuşatma,1462,7,II. Mehmed,Mehmed II,39.1,26.55,Midilli'nin Gattilusio senyörlüğü,Gattilusio lordship of Lesbos,https://islamansiklopedisi.org.tr/midilli
+221,Eflak seferi (1462),Ottoman campaign in Wallachia (1462),campaign,sefer,1462,7,II. Mehmed,Mehmed II,44.93,25.46,Eflak Voyvodalığı,Principality of Wallachia,https://islamansiklopedisi.org.tr/mehmed-ii
+26,Bosna seferi,Ottoman conquest of Bosnia and Herzegovina,campaign,sefer,1463,7,II. Mehmed,Mehmed II,43.9,17.8,Bosna Krallığı (Stefan Tomašević),Kingdom of Bosnia (Stephen Tomašević),https://islamansiklopedisi.org.tr/bosna-hersek
+222,Karaman'ın ilhakı (1468–1474),Ottoman conquest of Karaman,campaign,sefer,1468,7,II. Mehmed,Mehmed II,37.18,33.21,Karamanlı Devleti,Karamanid Beylik,https://islamansiklopedisi.org.tr/karamanogullari
+223,Eğriboz'un fethi,Siege of Negroponte (1470),siege,kuşatma,1470,7,II. Mehmed,Mehmed II,38.46,23.6,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/egriboz
+27,Otlukbeli,Battle of Otlukbeli,battle,savaş,1473,7,II. Mehmed,Mehmed II,39.9,40,Akkoyunlu Devleti (Uzun Hasan),Aq Qoyunlu (Uzun Hasan),https://islamansiklopedisi.org.tr/otlukbeli-savasi
+28,Kefe Seferi,Siege of Caffa (1475),campaign,sefer,1475,7,II. Mehmed,Mehmed II,45.03,35.38,Ceneviz kolonileri,Genoese colonies,https://islamansiklopedisi.org.tr/kefe
+225,Akdere Savaşı (Boğdan seferi),Battle of Valea Albă,battle,savaş,1476,7,II. Mehmed,Mehmed II,47.07,26.55,Boğdan Prensliği,Principality of Moldavia,https://islamansiklopedisi.org.tr/bogdan
+224,"İşkodra kuşatmaları (1474, 1478)","Sieges of Shkodër (1474, 1478)",siege,kuşatma,1478,7,II. Mehmed,Mehmed II,42.07,19.51,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/iskodra
+29,Venedik'le İstanbul Antlaşması,Treaty of Constantinople (1479),treaty,antlaşma,1479,7,II. Mehmed,Mehmed II,41.01,28.98,,,https://islamansiklopedisi.org.tr/mehmed-ii
+157,Otranto Seferi,Ottoman invasion of Otranto,campaign,sefer,1480,7,II. Mehmed,Mehmed II,40.15,18.49,Napoli Krallığı,Kingdom of Naples,https://islamansiklopedisi.org.tr/gedik-ahmed-pasa
+226,Rodos kuşatması (1480),Siege of Rhodes (1480),siege,kuşatma,1480,7,II. Mehmed,Mehmed II,36.44,28.23,Hospitalier Şövalyeleri,Knights Hospitaller,https://islamansiklopedisi.org.tr/rodos
+30,Lehistan ve Macaristan'la sulh,Peace with Poland and Hungary,treaty,antlaşma,,8,II. Bayezid,Bayezid II,,,,,
+161,Cem Sultan İsyanı,Revolt of Cem Sultan,revolt,isyan,1481,8,II. Bayezid,Bayezid II,,,Cem Sultan,Cem Sultan,https://islamansiklopedisi.org.tr/cem-sultan
+31,Kili ve Akkirman,Kilia and Akkerman,siege,kuşatma,1484,8,II. Bayezid,Bayezid II,45.45,29.26,Boğdan Voyvodalığı (Stefan cel Mare),Principality of Moldavia (Stephen the Great),https://islamansiklopedisi.org.tr/kili
+32,Memlûklarla barış,Peace with the Mamluks,treaty,antlaşma,1491,8,II. Bayezid,Bayezid II,,,,,https://islamansiklopedisi.org.tr/bayezid-ii
+136,Zonçio (Sapienza),Battle of Zonchio,naval battle,deniz savaşı,1499,8,II. Bayezid,Bayezid II,36.8,21.62,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/inebahti
+227,Modon'un fethi,Siege of Modon (1500),siege,kuşatma,1500,8,II. Bayezid,Bayezid II,36.8,21.71,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/modon
+33,Venedik'le antlaşma,Treaty with Venice,treaty,antlaşma,1503,8,II. Bayezid,Bayezid II,41.01,28.98,,,https://islamansiklopedisi.org.tr/bayezid-ii
+34,Memlûk sonrası Mısır düzeninin kurulması,A new order established in Egypt after the Mamluks,treaty,antlaşma,,9,I. Selim,Selim I,,,,,
+35,Venedik'ten Kıbrıs vergisinin devralınması,Takeover of the Cyprus tribute from Venice,treaty,antlaşma,,9,I. Selim,Selim I,,,,,
+162,Şahkulu İsyanı,Şahkulu Rebellion,revolt,isyan,1511,8,II. Bayezid,Bayezid II,,,Şahkulu Baba Tekeli (Safevî yanlısı Türkmenler),Şahkulu Baba Tekeli (pro-Safavid Turkmens),https://islamansiklopedisi.org.tr/sahkulu-baba-tekeli
+36,Çaldıran,Battle of Chaldiran,battle,savaş,1514,9,I. Selim,Selim I,39.13,43.9,Safevî Devleti (Şah İsmail),Safavid Empire (Shah Ismail),https://islamansiklopedisi.org.tr/caldiran-savasi
+37,Turnadağ,Battle of Turnadağ,battle,savaş,1515,9,I. Selim,Selim I,38,36.9,Dulkadir Beyliği (Alâüddevle),Dulkadir principality (Alaüddevle),https://islamansiklopedisi.org.tr/selim-i
+38,Mercidabık,Battle of Marj Dabiq,battle,savaş,1516,9,I. Selim,Selim I,36.6,37.1,Memlûk Devleti (Kansu Gavri),Mamluk Sultanate (Qansuh al-Ghawri),https://islamansiklopedisi.org.tr/mercidabik-muharebesi
+39,Ridaniye,Battle of Ridaniya,battle,savaş,1517,9,I. Selim,Selim I,30.08,31.28,Memlûk Devleti (Tomanbay),Mamluk Sultanate (Tuman Bay),https://islamansiklopedisi.org.tr/ridaniye-savasi
+163,Şah Velî (Celâl) İsyanı,Revolt of Şah Veli (Celal),revolt,isyan,1519,9,I. Selim,Selim I,,,Celâl oğlu Şah Velî (Safevî yanlısı),"Şah Veli, son of Celal (pro-Safavid)",https://islamansiklopedisi.org.tr/selim-i
+164,Canbirdi Gazâlî İsyanı,Revolt of Canbirdi Gazali,revolt,isyan,1520,10,I. Süleyman,Suleiman I,,,Canbirdi Gazâlî (Şam beylerbeyi),Canbirdi Gazali (governor of Damascus),https://islamansiklopedisi.org.tr/canbirdi-gazali
+40,Belgrad'ın fethi,Siege of Belgrade (1521),siege,kuşatma,1521,10,I. Süleyman,Suleiman I,44.8,20.46,Macaristan Krallığı,Kingdom of Hungary,https://islamansiklopedisi.org.tr/suleyman-i
+41,Rodos Kuşatması,Siege of Rhodes (1522),siege,kuşatma,1522,10,I. Süleyman,Suleiman I,36.44,28.22,Sen Jan (Rodos) şövalyeleri,Knights of St John (Rhodes),https://islamansiklopedisi.org.tr/suleyman-i
+165,Hain Ahmed Paşa İsyanı,Revolt of Ahmed Pasha,revolt,isyan,1524,10,I. Süleyman,Suleiman I,,,Ahmed Paşa (Mısır valisi),Ahmed Pasha (governor of Egypt),https://islamansiklopedisi.org.tr/ahmed-pasa-hain
+42,Mohaç,Battle of Mohács,battle,savaş,1526,10,I. Süleyman,Suleiman I,45.99,18.68,Macaristan Krallığı (II. Lajos),Kingdom of Hungary (Louis II),https://islamansiklopedisi.org.tr/suleyman-i
+166,Kalender Şah İsyanı,Revolt of Kalender Şah,revolt,isyan,1527,10,I. Süleyman,Suleiman I,,,Kalender Şah ve Türkmen aşiretleri,Kalender Şah and Turkmen tribes,https://islamansiklopedisi.org.tr/kalender-sah
+43,I. Viyana Kuşatması,Siege of Vienna (1529),siege,kuşatma,1529,10,I. Süleyman,Suleiman I,48.21,16.37,Habsburg Avusturyası,Habsburg Austria,https://islamansiklopedisi.org.tr/suleyman-i
+228,Penyon kalesinin alınışı (Cezayir),Capture of Peñón of Algiers,siege,kuşatma,1530,10,I. Süleyman,Suleiman I,36.79,3.06,İspanya Krallığı,Spanish Empire,https://islamansiklopedisi.org.tr/cezayir
+229,Alman seferi ve Güns kuşatması,Siege of Güns,campaign,sefer,1532,10,I. Süleyman,Suleiman I,47.39,16.54,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/suleyman-i
+44,İstanbul Antlaşması,Truce of Constantinople (1533),treaty,antlaşma,1533,10,I. Süleyman,Suleiman I,41.01,28.98,,,https://islamansiklopedisi.org.tr/suleyman-i
+45,Bağdat'ın fethi,Capture of Baghdad (1534),campaign,sefer,1534,10,I. Süleyman,Suleiman I,33.31,44.36,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/irakeyn-seferi
+230,Tunus'un alınışı ve kaybı (1534–1535),Conquest of Tunis (1534),siege,kuşatma,1534,10,I. Süleyman,Suleiman I,36.81,10.18,İspanya Krallığı,Spanish Empire,https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa
+46,Fransa ile ticaret ahidnamesi,Trade capitulation with France,treaty,antlaşma,1536,10,I. Süleyman,Suleiman I,41.01,28.98,,,https://islamansiklopedisi.org.tr/imtiyazat
+231,Korfu kuşatması (1537),Siege of Corfu (1537),siege,kuşatma,1537,10,I. Süleyman,Suleiman I,39.62,19.92,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/korfu
+47,Preveze,Battle of Preveza,naval battle,deniz savaşı,1538,10,I. Süleyman,Suleiman I,38.96,20.75,"Haçlı donanması (Venedik, İspanya, Papalık, Ceneviz)","Holy League fleet (Venice, Spain, Papacy, Genoa)",https://islamansiklopedisi.org.tr/preveze-deniz-muharebesi
+137,Diu Kuşatması,Siege of Diu (1538),siege,kuşatma,1538,10,I. Süleyman,Suleiman I,20.71,70.98,Portekiz İmparatorluğu,Portuguese Empire,https://islamansiklopedisi.org.tr/diu
+232,Nova'nın (Castelnuovo) geri alınışı,Siege of Castelnuovo,siege,kuşatma,1539,10,I. Süleyman,Suleiman I,42.45,18.54,İspanya Krallığı,Spanish Empire,https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa
+233,V. Karl'ın Cezayir seferi (1541),Algiers expedition (1541),battle,savaş,1541,10,I. Süleyman,Suleiman I,36.76,3.06,İspanya Krallığı,Spanish Empire,https://islamansiklopedisi.org.tr/cezayir
+234,Budin'in ilhakı (1541),Siege of Buda (1541),campaign,sefer,1541,10,I. Süleyman,Suleiman I,47.5,19.04,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/budin
+235,Nice kuşatması (1543),Siege of Nice,siege,kuşatma,1543,10,I. Süleyman,Suleiman I,43.7,7.27,Savoie Dukalığı,Duchy of Savoy,https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa
+48,Trablus'un fethi,Siege of Tripoli (1551),siege,kuşatma,1551,10,I. Süleyman,Suleiman I,32.88,13.19,Sen Jan şövalyeleri (Malta),Knights of St John (Malta),https://islamansiklopedisi.org.tr/trablusgarp
+49,Temeşvar'ın fethi,Siege of Temesvár (1552),siege,kuşatma,1552,10,I. Süleyman,Suleiman I,45.76,21.23,Habsburg Avusturyası,Habsburg Austria,https://islamansiklopedisi.org.tr/sokullu-mehmed-pasa
+236,Eğri kuşatması (1552),Siege of Eger (1552),siege,kuşatma,1552,10,I. Süleyman,Suleiman I,47.9,20.38,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/egri
+237,Nahçıvan seferi (1553–1554),Nakhchivan campaign (1553–1554),campaign,sefer,1553,10,I. Süleyman,Suleiman I,39.21,45.41,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/nahcivan
+138,Hürmüz Deniz Savaşı,Ottoman campaign against Hormuz,naval battle,deniz savaşı,1554,10,I. Süleyman,Suleiman I,26.45,56.3,Portekiz İmparatorluğu,Portuguese Empire,https://islamansiklopedisi.org.tr/seydi-ali-reis
+50,Amasya Antlaşması,Peace of Amasya,treaty,antlaşma,1555,10,I. Süleyman,Suleiman I,40.65,35.83,,,https://islamansiklopedisi.org.tr/amasya-antlasmasi
+167,Şehzade Bayezid İsyanı,Revolt of Prince Bayezid,revolt,isyan,1559,10,I. Süleyman,Suleiman I,,,Şehzade Bayezid,Prince Bayezid,https://islamansiklopedisi.org.tr/bayezid-sehzade
+139,Cerbe,Battle of Djerba,naval battle,deniz savaşı,1560,10,I. Süleyman,Suleiman I,33.8,10.9,"Kutsal İttifak donanması (İspanya, Venedik, Papalık, Malta)","Holy League fleet (Spain, Venice, Papacy, Malta)",https://islamansiklopedisi.org.tr/cerbe
+140,Malta Kuşatması,Great Siege of Malta,siege,kuşatma,1565,10,I. Süleyman,Suleiman I,35.89,14.51,Sen Jan şövalyeleri (Malta),Knights of St John (Malta),https://islamansiklopedisi.org.tr/malta
+51,Zigetvar Kuşatması,Siege of Szigetvár,siege,kuşatma,1566,10,I. Süleyman,Suleiman I,46.05,17.8,Habsburg Avusturyası (Zrinski savunması),Habsburg Austria (Zrinski's defence),https://islamansiklopedisi.org.tr/sigetvar
+238,Açe seferi (1567–1568),Ottoman expedition to Aceh,campaign,sefer,1567,11,II. Selim,Selim II,5.55,95.32,Portekiz İmparatorluğu,Portuguese Empire,https://islamansiklopedisi.org.tr/ace
+52,Edirne Antlaşması,Treaty of Adrianople (1568),treaty,antlaşma,1568,11,II. Selim,Selim II,,,,,https://islamansiklopedisi.org.tr/selim-ii
+239,Astarhan (Ejderhan) seferi ve Don–Volga kanalı (1569),Astrakhan Expedition (1569),campaign,sefer,1569,11,II. Selim,Selim II,46.35,48.03,Rus Çarlığı,Tsardom of Russia,https://islamansiklopedisi.org.tr/kirim
+240,Yemen'in yeniden fethi (1569–1571),Ottoman–Zaydi conflict,campaign,sefer,1569,11,II. Selim,Selim II,15.35,44.21,Zeydî İmam Mutahhar,Zaydi Imam al-Mutahhar,https://islamansiklopedisi.org.tr/yemen
+54,Kıbrıs'ın fethi,Ottoman–Venetian War (1570–1573),siege,kuşatma,1571,11,II. Selim,Selim II,35.17,33.36,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/kibris
+55,İnebahtı,Battle of Lepanto,naval battle,deniz savaşı,1571,11,II. Selim,Selim II,38.39,21.83,"Kutsal İttifak donanması (İspanya, Venedik, Papalık)","Holy League fleet (Spain, Venice, Papacy)",https://islamansiklopedisi.org.tr/inebahti-deniz-savasi
+56,Venedik'le Kıbrıs barışı,Peace with Venice over Cyprus,treaty,antlaşma,1573,11,II. Selim,Selim II,41.01,28.98,,,https://islamansiklopedisi.org.tr/kibris
+57,Tunus'un fethi,Conquest of Tunis (1574),siege,kuşatma,1574,11,II. Selim,Selim II,36.8,10.18,İspanya Krallığı,Kingdom of Spain,https://islamansiklopedisi.org.tr/tunus
+58,Çıldır,Battle of Çıldır,battle,savaş,1578,12,III. Murad,Murad III,41.13,43.13,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/lala-mustafa-pasa
+59,Tebriz'in alınışı,Ottoman–Safavid War (1578–1590),campaign,sefer,1585,12,III. Murad,Murad III,38.07,46.29,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/murad-iii
+168,Beylerbeyi Vakası,Beylerbeyi Incident,revolt,isyan,1589,12,III. Murad,Murad III,,,Kapıkulu askerleri,Janissaries and household troops (kapıkulu),https://islamansiklopedisi.org.tr/murad-iii
+60,Ferhat Paşa (İstanbul) Antlaşması,Treaty of Constantinople (1590),treaty,antlaşma,1590,12,III. Murad,Murad III,41.01,28.98,,,https://islamansiklopedisi.org.tr/murad-iii
+241,Kulpa (Sisak) bozgunu ve Uzun Savaş'ın başlaması (1593),Battle of Sisak,battle,savaş,1593,12,III. Murad,Murad III,45.47,16.37,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/murad-iii
+61,Eğri'nin fethi,Siege of Eger (1596),siege,kuşatma,1596,13,III. Mehmed,Mehmed III,47.9,20.37,Habsburg Avusturyası,Habsburg Austria,https://islamansiklopedisi.org.tr/egri
+62,Haçova,Battle of Keresztes,battle,savaş,1596,13,III. Mehmed,Mehmed III,47.8,20.87,Habsburg–Erdel ordusu,Habsburg–Transylvanian army,https://islamansiklopedisi.org.tr/hacova-meydan-savasi
+169,Karayazıcı İsyanı,Revolt of Karayazıcı,revolt,isyan,1599,13,III. Mehmed,Mehmed III,,,Karayazıcı Abdülhalim ve Celâlîler,Karayazıcı Abdülhalim and the Celalis,https://islamansiklopedisi.org.tr/karayazici-abdulhalim
+242,Kanije'nin fethi (1600) ve müdafaası (1601),Siege of Nagykanizsa,siege,kuşatma,1600,13,III. Mehmed,Mehmed III,46.45,16.99,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/tiryaki-hasan-pasa
+63,Zitvatorok Antlaşması,Peace of Zsitvatorok,treaty,antlaşma,1606,14,I. Ahmed,Ahmed I,47.76,18.04,,,https://islamansiklopedisi.org.tr/zitvatorok-antlasmasi
+170,Canbolatoğlu Ali Paşa İsyanı,Revolt of Canbolatoğlu Ali Pasha,revolt,isyan,1606,14,I. Ahmed,Ahmed I,,,Canbolatoğlu Ali Paşa,Canbolatoğlu Ali Pasha,https://islamansiklopedisi.org.tr/canbolatogullari
+171,Kalenderoğlu İsyanı,Revolt of Kalenderoğlu,revolt,isyan,1607,14,I. Ahmed,Ahmed I,,,Kalenderoğlu Mehmed ve Celâlîler,Kalenderoğlu Mehmed and the Celalis,https://islamansiklopedisi.org.tr/kalenderoglu-mehmed
+64,Nasuh Paşa Antlaşması,Treaty of Nasuh Pasha,treaty,antlaşma,1612,14,I. Ahmed,Ahmed I,41.01,28.98,,,https://islamansiklopedisi.org.tr/nasuh-pasa
+65,Hotin Antlaşması,Treaty of Khotyn,treaty,antlaşma,1621,16,II. Osman,Osman II,48.51,26.49,,,https://islamansiklopedisi.org.tr/hotin
+172,Haile-i Osmaniye,Regicide of Osman II (Haile-i Osmaniye),revolt,isyan,1622,16,II. Osman,Osman II,,,Yeniçeriler ve sipahiler,Janissaries and sipahis,https://islamansiklopedisi.org.tr/osman-ii
+173,Abaza Mehmed Paşa İsyanı,Revolt of Abaza Mehmed Pasha,revolt,isyan,1622,15,I. Mustafa,Mustafa I,,,Abaza Mehmed Paşa (Erzurum beylerbeyi),Abaza Mehmed Pasha (governor of Erzurum),https://islamansiklopedisi.org.tr/abaza-pasa
+66,Bağdat'ın kaybı,Ottoman–Safavid War (1623–1639),siege,kuşatma,1623,17,IV. Murad,Murad IV,33.31,44.36,Safevî Devleti (Şah Abbas),Safavid Empire (Shah Abbas),https://islamansiklopedisi.org.tr/bagdat
+174,1632 Zorbalar İsyanı,Revolt of the Zorbas (1632),revolt,isyan,1632,17,IV. Murad,Murad IV,,,Sipahi ve yeniçeri zorbaları (Topal Receb Paşa'nın kışkırtmasıyla),Sipahi and janissary ringleaders (incited by Topal Receb Pasha),https://islamansiklopedisi.org.tr/murad-iv
+67,Revan Seferi,Siege of Erivan (1635),campaign,sefer,1635,17,IV. Murad,Murad IV,40.18,44.51,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/revan
+175,Maanoğlu Fahreddin İsyanı,Revolt of Fakhr al-Din Maʿn,revolt,isyan,1635,17,IV. Murad,Murad IV,,,Maanoğlu Fahreddin (Lübnan Dürzî emîri),Fakhr al-Din Maʿn (Druze emir of Lebanon),https://islamansiklopedisi.org.tr/lubnan
+68,Bağdat'ın geri alınışı,Ottoman–Safavid War (1623–1639),siege,kuşatma,1638,17,IV. Murad,Murad IV,33.31,44.36,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/bagdat
+69,Kasr-ı Şirin Antlaşması,Treaty of Zuhab,treaty,antlaşma,1639,17,IV. Murad,Murad IV,34.51,45.58,Safevî Devleti (İran),Safavid Empire (Persia),https://islamansiklopedisi.org.tr/kasrisirin-antlasmasi
+70,Hanya'nın fethi,Siege of Chania (1645),siege,kuşatma,1645,18,İbrahim,Ibrahim,35.51,24.02,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/girit
+176,Varvar Ali Paşa İsyanı,Revolt of Varvar Ali Pasha,revolt,isyan,1647,18,İbrahim,Ibrahim,,,Varvar Ali Paşa (Sivas beylerbeyi),Varvar Ali Pasha (governor of Sivas),https://islamansiklopedisi.org.tr/varvar-ali-pasa
+177,Sultan İbrahim'in tahttan indirilmesi,Deposition of Sultan İbrahim,revolt,isyan,1648,18,İbrahim,Ibrahim,,,"Yeniçeri ağaları, ulema ve devlet adamları","Janissary officers, ulema and statesmen",https://islamansiklopedisi.org.tr/mehmed-iv
+141,Çanakkale Deniz Savaşı,Battle of the Dardanelles (1656),naval battle,deniz savaşı,1656,19,IV. Mehmed,Mehmed IV,40.05,26.3,Venedik Cumhuriyeti (ve Malta),Republic of Venice (and Malta),https://islamansiklopedisi.org.tr/kenan-pasa
+178,Çınar Vakası,Plane Tree Incident,revolt,isyan,1656,19,IV. Mehmed,Mehmed IV,,,Yeniçeriler ve sipahiler,Janissaries and sipahis,https://islamansiklopedisi.org.tr/cinar-vakasi
+179,Abaza Hasan Paşa İsyanı,Revolt of Abaza Hasan Pasha,revolt,isyan,1658,19,IV. Mehmed,Mehmed IV,,,Abaza Hasan Paşa ve Köprülü'nün muhalifleri,Abaza Hasan Pasha and opponents of Köprülü,https://islamansiklopedisi.org.tr/abaza-hasan
+243,Uyvar'ın fethi (1663),Siege of Érsekújvár,siege,kuşatma,1663,19,IV. Mehmed,Mehmed IV,47.99,18.16,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa
+71,Vasvar Antlaşması,Peace of Vasvár,treaty,antlaşma,1664,19,IV. Mehmed,Mehmed IV,47.05,16.8,,,https://islamansiklopedisi.org.tr/vasvar-antlasmasi
+244,Saint Gotthard (Mogersdorf) Savaşı (1664),Battle of Saint Gotthard (1664),battle,savaş,1664,19,IV. Mehmed,Mehmed IV,46.95,16.27,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa
+72,Kandiye'nin fethi,Siege of Candia,siege,kuşatma,1669,19,IV. Mehmed,Mehmed IV,35.34,25.14,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/kandiye
+73,Kamaniçe'nin fethi,Siege of Kamenets,siege,kuşatma,1672,19,IV. Mehmed,Mehmed IV,48.68,26.57,Lehistan–Litvanya Birliği,Polish–Lithuanian Commonwealth,https://islamansiklopedisi.org.tr/kamanice
+74,Bucaş Antlaşması,Treaty of Buchach,treaty,antlaşma,1672,19,IV. Mehmed,Mehmed IV,49.07,25.39,,,https://islamansiklopedisi.org.tr/bucas-antlasmasi
+245,Hotin Savaşı (1673),Battle of Khotyn (1673),battle,savaş,1673,19,IV. Mehmed,Mehmed IV,48.52,26.5,Lehistan-Litvanya Birliği,Polish–Lithuanian Commonwealth,https://islamansiklopedisi.org.tr/hotin
+246,Çehrin seferleri (1677–1678),Chyhyryn campaigns,campaign,sefer,1677,19,IV. Mehmed,Mehmed IV,49.08,32.66,Rus Çarlığı,Tsardom of Russia,https://islamansiklopedisi.org.tr/cehrin-seferi
+75,Bahçesaray Antlaşması,Treaty of Bakhchisarai,treaty,antlaşma,1681,19,IV. Mehmed,Mehmed IV,44.75,33.86,,,https://islamansiklopedisi.org.tr/mehmed-iv
+76,II. Viyana Kuşatması,Battle of Vienna,siege,kuşatma,1683,19,IV. Mehmed,Mehmed IV,48.21,16.37,Habsburg–Lehistan (Kutsal İttifak),Habsburg–Poland (Holy League),https://islamansiklopedisi.org.tr/viyana
+247,Mora'nın Venedik işgali (1684–1686),Morean War,campaign,sefer,1685,19,IV. Mehmed,Mehmed IV,37.51,22.37,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/mora
+77,Budin'in kaybı,Siege of Buda (1686),siege,kuşatma,1686,19,IV. Mehmed,Mehmed IV,47.5,19.04,Kutsal İttifak (Habsburg Avusturyası),Holy League (Habsburg Austria),https://islamansiklopedisi.org.tr/budin
+180,1687 Ordu İsyanı,Army Revolt of 1687,revolt,isyan,1687,19,IV. Mehmed,Mehmed IV,,,Ordu (Mohaç yenilgisinden sonra),The army (after the defeat at Mohács),https://islamansiklopedisi.org.tr/mehmed-iv
+248,Belgrad'ın kaybı ve geri alınışı (1688–1690),Siege of Belgrade (1690),siege,kuşatma,1690,20,II. Süleyman,Suleiman II,44.82,20.46,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/kopruluzade-fazil-mustafa-pasa
+78,Salankamen,Battle of Slankamen,battle,savaş,1691,21,II. Ahmed,Ahmed II,45.13,20.25,Habsburg Avusturyası,Habsburg Austria,https://islamansiklopedisi.org.tr/ahmed-ii
+142,Koyun Adaları,Battle of the Oinousses Islands,naval battle,deniz savaşı,1695,22,II. Mustafa,Mustafa II,38.52,26.23,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/sakiz-adasi
+249,Azak kuşatmaları ve Azak'ın kaybı (1695–1696),Azov campaigns (1695–1696),siege,kuşatma,1696,22,II. Mustafa,Mustafa II,47.11,39.42,Rus Çarlığı,Tsardom of Russia,https://islamansiklopedisi.org.tr/azak
+79,Zenta,Battle of Zenta,battle,savaş,1697,22,II. Mustafa,Mustafa II,45.93,20.09,Habsburg Avusturyası (Savoyalı Eugen),Habsburg Austria (Prince Eugene of Savoy),https://islamansiklopedisi.org.tr/zenta
+80,Karlofça Antlaşması,Treaty of Karlowitz,treaty,antlaşma,1699,22,II. Mustafa,Mustafa II,45.2,19.94,"Kutsal İttifak (Avusturya, Venedik, Lehistan, Rusya)","Holy League (Austria, Venice, Poland, Russia)",https://islamansiklopedisi.org.tr/karlofca
+81,İstanbul Antlaşması,Treaty of Constantinople (1700),treaty,antlaşma,1700,22,II. Mustafa,Mustafa II,41.01,28.98,,,https://islamansiklopedisi.org.tr/karlofca
+181,Edirne Vakası,Edirne Incident,revolt,isyan,1703,22,II. Mustafa,Mustafa II,,,"Cebeciler, yeniçeriler, ulema ve esnaf","Armourers, janissaries, ulema and tradesmen",https://islamansiklopedisi.org.tr/edirne-vakasi
+82,Prut Savaşı,Russo-Turkish War (1710–1713),battle,savaş,1711,23,III. Ahmed,Ahmed III,46.62,28.03,Rusya Çarlığı (I. Petro),Tsardom of Russia (Peter I),https://islamansiklopedisi.org.tr/baltaci-mehmed-pasa
+83,Edirne Antlaşması,Treaty of Adrianople (1713),treaty,antlaşma,1713,23,III. Ahmed,Ahmed III,,,,,https://islamansiklopedisi.org.tr/ahmed-iii
+250,Mora'nın geri alınışı (1715),Ottoman reconquest of the Morea (1715),campaign,sefer,1715,23,III. Ahmed,Ahmed III,37.51,22.37,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/sehid-ali-pasa
+251,Petervaradin (Varadin) Savaşı (1716),Battle of Petrovaradin,battle,savaş,1716,23,III. Ahmed,Ahmed III,45.25,19.87,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/sehid-ali-pasa
+252,Korfu kuşatması (1716),Siege of Corfu (1716),siege,kuşatma,1716,23,III. Ahmed,Ahmed III,39.62,19.92,Venedik Cumhuriyeti,Republic of Venice,https://islamansiklopedisi.org.tr/korfu
+143,Matapan,Battle of Matapan,naval battle,deniz savaşı,1717,23,III. Ahmed,Ahmed III,36.38,22.48,"Venedik, Portekiz, Papalık ve Malta donanmaları","Fleets of Venice, Portugal, the Papacy and Malta",
+253,Belgrad'ın kaybı (1717),Siege of Belgrade (1717),siege,kuşatma,1717,23,III. Ahmed,Ahmed III,44.82,20.46,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/halil-pasa-arnavut
+84,Pasarofça Antlaşması,Treaty of Passarowitz,treaty,antlaşma,1718,23,III. Ahmed,Ahmed III,44.62,21.19,Avusturya ve Venedik,Austria and Venice,https://islamansiklopedisi.org.tr/pasarofca-antlasmasi
+254,İran seferleri (1723–1726),Ottoman campaigns in Iran (1723–1726),campaign,sefer,1723,23,III. Ahmed,Ahmed III,40.18,44.51,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/ahmed-iii
+85,Hemedan Antlaşması,Treaty of Hamedan,treaty,antlaşma,1727,23,III. Ahmed,Ahmed III,34.8,48.51,,,https://islamansiklopedisi.org.tr/hemedan
+182,Patrona Halil İsyanı,Patrona Halil Revolt,revolt,isyan,1730,23,III. Ahmed,Ahmed III,,,"Patrona Halil ve İstanbul halkı, yeniçeriler","Patrona Halil, the people of Istanbul and janissaries",https://islamansiklopedisi.org.tr/ahmed-iii
+255,Ahmed Paşa Antlaşması (1732),Treaty of Ahmed Pasha (1732),treaty,antlaşma,1732,24,I. Mahmud,Mahmud I,,,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/mahmud-i-3
+256,Bağdat kuşatması ve Topal Osman Paşa'nın zaferi (1733),Siege of Baghdad (1733),siege,kuşatma,1733,24,I. Mahmud,Mahmud I,33.31,44.36,Safevî Devleti,Safavid Empire,https://islamansiklopedisi.org.tr/bagdat
+257,Banaluka Savaşı (1737),Battle of Banja Luka,battle,savaş,1737,24,I. Mahmud,Mahmud I,44.77,17.19,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/banaluka
+86,Belgrad Antlaşması,Treaty of Belgrade,treaty,antlaşma,1739,24,I. Mahmud,Mahmud I,44.8,20.46,Avusturya ve Rusya,Austria and Russia,https://islamansiklopedisi.org.tr/mahmud-i-3
+87,Kerden Antlaşması,Treaty of Kerden,treaty,antlaşma,1746,24,I. Mahmud,Mahmud I,35.2,48.5,"İran (Afşar hanedanı, Nadir Şah)","Persia (Afsharid dynasty, Nader Shah)",https://islamansiklopedisi.org.tr/mahmud-i-3
+183,Bulutkapan Ali Bey İsyanı,Revolt of Ali Bey al-Kabir,revolt,isyan,1768,26,III. Mustafa,Mustafa III,,,Bulutkapan Ali Bey (Mısır kölemen beyi),Ali Bey al-Kabir (Mamluk bey of Egypt),https://islamansiklopedisi.org.tr/ali-bey-bulutkapan
+88,Çeşme Baskını,Battle of Chesma,naval battle,deniz savaşı,1770,26,III. Mustafa,Mustafa III,38.32,26.3,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/cesme-vakasi
+184,Mora İsyanı (1770),Orlov Revolt (1770),revolt,isyan,1770,26,III. Mustafa,Mustafa III,,,Mora Rumları (Rus donanmasının kışkırtmasıyla),Greeks of the Morea (incited by the Russian fleet),https://islamansiklopedisi.org.tr/mora
+258,Kartal Muharebesi (1770),Battle of Kagul,battle,savaş,1770,26,III. Mustafa,Mustafa III,45.9,28.19,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/ivazzade-halil-pasa
+89,Küçük Kaynarca Antlaşması,Treaty of Küçük Kaynarca,treaty,antlaşma,1774,27,I. Abdülhamid,Abdulhamid I,43.97,27.5,Rusya İmparatorluğu (II. Katerina),Russian Empire (Catherine II),https://islamansiklopedisi.org.tr/kucuk-kaynarca-antlasmasi
+90,Aynalıkavak Tenkihnamesi,Treaty of Aynalıkavak,treaty,antlaşma,1779,27,I. Abdülhamid,Abdulhamid I,41.04,28.955,,,https://islamansiklopedisi.org.tr/abdulhamid-i
+91,Kırım'ın ilhakı,1783 Russian annexation of Crimea,event,olay,1783,27,I. Abdülhamid,Abdulhamid I,44.95,34.1,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/kirim
+144,Özi Deniz Savaşı,Ochakiv (1787),naval battle,deniz savaşı,1787,27,I. Abdülhamid,Abdulhamid I,46.6,31.55,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/cezayirli-gazi-hasan-pasa
+259,Kılburun hücumu ve Özi'nin kaybı (1787–1788),Siege of Ochakov (1788),siege,kuşatma,1787,27,I. Abdülhamid,Abdulhamid I,46.61,31.54,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/yusuf-pasa-koca
+145,Yılan Adası (Fidonisi),Battle of Fidonisi,naval battle,deniz savaşı,1788,27,I. Abdülhamid,Abdulhamid I,45.25,30.2,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/cezayirli-gazi-hasan-pasa
+260,Fokşan ve Boza (Rımnik) bozgunları (1789),Battle of Rymnik,battle,savaş,1789,28,III. Selim,Selim III,45.7,27.18,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/yusuf-pasa-koca
+146,Tendra,Battle of Tendra,naval battle,deniz savaşı,1790,28,III. Selim,Selim III,46.2,31.6,Rusya İmparatorluğu,Russian Empire,
+147,Kaliakra,Battle of Cape Kaliakra,naval battle,deniz savaşı,1791,28,III. Selim,Selim III,43.36,28.47,Rusya İmparatorluğu,Russian Empire,
+261,Ziştovi Antlaşması,Treaty of Sistova,treaty,antlaşma,1791,28,III. Selim,Selim III,43.62,25.35,Habsburg Monarşisi,Habsburg Monarchy,https://islamansiklopedisi.org.tr/zistovi-antlasmasi
+92,Yaş Antlaşması,Treaty of Jassy,treaty,antlaşma,1792,28,III. Selim,Selim III,47.16,27.59,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/yas-antlasmasi
+93,Mısır'ın Fransız işgali,French invasion of Egypt and Syria,battle,savaş,1798,28,III. Selim,Selim III,30.08,31.28,Fransa (Napolyon Bonapart),France (Napoleon Bonaparte),https://islamansiklopedisi.org.tr/misir
+94,İngiltere ve Rusya ile ittifak,Alliance with Britain and Russia,treaty,antlaşma,1799,28,III. Selim,Selim III,41.01,28.98,,,https://islamansiklopedisi.org.tr/rusya
+262,Akkâ müdafaası (1799),Siege of Acre (1799),siege,kuşatma,1799,28,III. Selim,Selim III,32.92,35.07,Fransa Cumhuriyeti,French Republic,https://islamansiklopedisi.org.tr/cezzar-ahmed-pasa
+95,Fransa ile Paris Antlaşması,Treaty of Paris (1802),treaty,antlaşma,1802,28,III. Selim,Selim III,48.86,2.35,,,https://islamansiklopedisi.org.tr/selim-iii
+185,Birinci Sırp İsyanı,First Serbian Uprising,revolt,isyan,1804,28,III. Selim,Selim III,,,Sırplar (Karadjordje önderliğinde),Serbs (led by Karađorđe),https://islamansiklopedisi.org.tr/sirbistan
+148,İngiliz donanmasının Çanakkale'yi geçişi,Dardanelles operation (1807),naval battle,deniz savaşı,1807,28,III. Selim,Selim III,40.15,26.4,Birleşik Krallık (Amiral Duckworth),United Kingdom (Admiral Duckworth),https://islamansiklopedisi.org.tr/canakkale-bogazi
+149,Çanakkale Boğazı Deniz Savaşı,Battle of the Dardanelles (1807),naval battle,deniz savaşı,1807,28,III. Selim,Selim III,40,26.2,Rusya İmparatorluğu (Amiral Senyavin),Russian Empire (Admiral Senyavin),https://islamansiklopedisi.org.tr/bozcaada
+150,Limni (Aynaroz),Battle of Athos,naval battle,deniz savaşı,1807,29,IV. Mustafa,Mustafa IV,39.9,24.9,Rusya İmparatorluğu (Amiral Senyavin),Russian Empire (Admiral Senyavin),
+186,Kabakçı Mustafa İsyanı,Kabakçı Mustafa Revolt,revolt,isyan,1807,28,III. Selim,Selim III,,,Boğaz yamakları ve yeniçeriler (Kabakçı Mustafa önderliğinde),Bosporus auxiliaries and janissaries (led by Kabakçı Mustafa),https://islamansiklopedisi.org.tr/kabakci-isyani
+187,Alemdar'ın İstanbul'a yürüyüşü (Rusçuk Yârânı),Alemdar's March on Istanbul (Rusçuk Committee),revolt,isyan,1808,29,IV. Mustafa,Mustafa IV,,,Alemdar Mustafa Paşa ve Rusçuk Yârânı,Alemdar Mustafa Pasha and the Rusçuk Committee,https://islamansiklopedisi.org.tr/alemdar-mustafa-pasa
+188,Alemdar Vakası,Alemdar Incident,revolt,isyan,1808,30,II. Mahmud,Mahmud II,,,Yeniçeriler,Janissaries,https://islamansiklopedisi.org.tr/alemdar-mustafa-pasa
+263,Kal'a-i Sultâniyye (Çanakkale) Antlaşması,Treaty of the Dardanelles,treaty,antlaşma,1809,30,II. Mahmud,Mahmud II,40.15,26.41,Birleşik Krallık,United Kingdom,https://islamansiklopedisi.org.tr/bogazlar-meselesi
+264,Hicaz seferi ve Dir'iye'nin alınışı (1811–1818),Ottoman–Wahhabi war,campaign,sefer,1811,30,II. Mahmud,Mahmud II,24.74,46.57,Suudî-Vehhâbî Emirliği (Dir'iye),Emirate of Diriyah,https://islamansiklopedisi.org.tr/kavalali-mehmed-ali-pasa
+96,Bükreş Antlaşması,Treaty of Bucharest (1812),treaty,antlaşma,1812,30,II. Mahmud,Mahmud II,44.43,26.1,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/mahmud-ii-2
+189,İkinci Sırp İsyanı,Second Serbian Uprising,revolt,isyan,1815,30,II. Mahmud,Mahmud II,,,Sırplar (Miloş Obrenoviç önderliğinde),Serbs (led by Miloš Obrenović),https://islamansiklopedisi.org.tr/sirbistan
+190,Tepedelenli Ali Paşa İsyanı,Revolt of Ali Pasha of Yanina,revolt,isyan,1820,30,II. Mahmud,Mahmud II,,,Tepedelenli Ali Paşa (Yanya valisi),Ali Pasha of Tepelenë (governor of Yanina),https://islamansiklopedisi.org.tr/tepedelenli-ali-pasa
+265,Sudan'ın ilhakı (1820–1822),Egyptian conquest of Sudan (1820–1822),campaign,sefer,1820,30,II. Mahmud,Mahmud II,13.55,33.63,Func Sultanlığı,Funj Sultanate,https://islamansiklopedisi.org.tr/kavalali-mehmed-ali-pasa
+191,Yunan İsyanı,Greek War of Independence,revolt,isyan,1821,30,II. Mahmud,Mahmud II,37.51,22.37,Rum isyancılar (Etniki Eterya),Greek insurgents (Filiki Eteria),https://islamansiklopedisi.org.tr/yunanistan
+266,Birinci Erzurum Antlaşması,First Treaty of Erzurum,treaty,antlaşma,1823,30,II. Mahmud,Mahmud II,39.91,41.27,Kaçarlar (İran),Qajar Iran,https://islamansiklopedisi.org.tr/erzurum
+192,Vaka-i Hayriye,Auspicious Incident,revolt,isyan,1826,30,II. Mahmud,Mahmud II,,,Yeniçeriler,Janissaries,https://islamansiklopedisi.org.tr/vaka-i-hayriyye
+267,Akkirman Sözleşmesi,Akkerman Convention,treaty,antlaşma,1826,30,II. Mahmud,Mahmud II,46.19,30.35,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/akkirman
+97,Navarin,Battle of Navarino,naval battle,deniz savaşı,1827,30,II. Mahmud,Mahmud II,36.91,21.7,İngiltere–Fransa–Rusya birleşik donanması,British–French–Russian combined fleet,https://islamansiklopedisi.org.tr/navarin
+98,Edirne Antlaşması,Treaty of Adrianople (1829),treaty,antlaşma,1829,30,II. Mahmud,Mahmud II,41.68,26.56,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/edirne-antlasmasi
+268,Kulefçe Savaşı (1829),Battle of Kulevicha,battle,savaş,1829,30,II. Mahmud,Mahmud II,43.2,27.3,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/resid-mehmed-pasa
+99,Cezayir'in işgali,French conquest of Algeria,event,olay,1830,30,II. Mahmud,Mahmud II,36.75,3.06,Fransa,France,https://islamansiklopedisi.org.tr/cezayir
+193,Kavalalı Mehmed Ali Paşa İsyanı,Revolt of Mehmed Ali Pasha of Egypt,revolt,isyan,1831,30,II. Mahmud,Mahmud II,,,Kavalalı Mehmed Ali Paşa (Mısır valisi),Mehmed Ali Pasha (governor of Egypt),https://islamansiklopedisi.org.tr/kavalali-mehmed-ali-pasa
+285,Bosna İsyanı (1831–1832),Bosnian uprising (1831–1832),revolt,isyan,1831,30,II. Mahmud,Mahmud II,,,Hüseyin Gradaşçeviç ve Bosnalı âyan,Husein Gradaščević and the Bosnian notables,https://islamansiklopedisi.org.tr/bosna-hersek
+100,Hünkâr İskelesi Antlaşması,Treaty of Hünkâr İskelesi,treaty,antlaşma,1833,30,II. Mahmud,Mahmud II,41.13,29.1,,,https://islamansiklopedisi.org.tr/hunkar-iskelesi-antlasmasi
+101,Balta Limanı Ticaret Antlaşması,Treaty of Balta Liman,treaty,antlaşma,1838,30,II. Mahmud,Mahmud II,41.1,29.05,,,https://islamansiklopedisi.org.tr/baltalimani-muahedesi
+102,Londra Boğazlar Sözleşmesi,London Straits Convention,treaty,antlaşma,1841,31,I. Abdülmecid,Abdulmejid I,51.51,-0.13,,,https://islamansiklopedisi.org.tr/bogazlar-meselesi
+269,İkinci Erzurum Antlaşması,Second Treaty of Erzurum,treaty,antlaşma,1847,31,I. Abdülmecid,Abdulmejid I,39.91,41.27,Kaçarlar (İran),Qajar Iran,https://islamansiklopedisi.org.tr/iran
+270,Karadağ seferleri (1852–1862),Montenegrin–Ottoman wars (1852–1862),battle,savaş,1852,31,I. Abdülmecid,Abdulmejid I,42.44,18.94,Karadağ,Montenegro,https://islamansiklopedisi.org.tr/karadag
+103,Sinop Baskını,Battle of Sinop,naval battle,deniz savaşı,1853,31,I. Abdülmecid,Abdulmejid I,42.03,35.15,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/sinop
+271,Silistre müdafaası (1854),Siege of Silistra,siege,kuşatma,1854,31,I. Abdülmecid,Abdulmejid I,44.12,27.26,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/silistre
+104,Sivastopol Kuşatması,Siege of Sevastopol (1854–1855),siege,kuşatma,1855,31,I. Abdülmecid,Abdulmejid I,44.6,33.53,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/paris-antlasmasi
+105,Paris Antlaşması,Treaty of Paris (1856),treaty,antlaşma,1856,31,I. Abdülmecid,Abdulmejid I,48.86,2.35,Rusya İmparatorluğu (Kırım Harbi sonu),Russian Empire (end of the Crimean War),https://islamansiklopedisi.org.tr/paris-antlasmasi
+286,Kuleli Vakası (1859),Kuleli incident,revolt,isyan,1859,31,I. Abdülmecid,Abdulmejid I,,,Kuleli cemiyeti (Şeyh Ahmed Efendi),Kuleli society (Sheikh Ahmed Efendi),https://islamansiklopedisi.org.tr/kuleli-vakasi
+194,Girit İsyanı (1866–1869),Cretan Revolt (1866–1869),revolt,isyan,1866,32,Abdülaziz,Abdulaziz,,,Girit Rumları (Yunanistan'ın desteğiyle),Cretan Greeks (backed by Greece),https://islamansiklopedisi.org.tr/girit
+106,Londra Konferansı,Treaty of London (1871),treaty,antlaşma,1871,32,Abdülaziz,Abdulaziz,51.51,-0.13,,,https://islamansiklopedisi.org.tr/bogazlar-meselesi
+195,Hersek İsyanı,Herzegovina Uprising,revolt,isyan,1875,32,Abdülaziz,Abdulaziz,,,"Hersek ve Bosna Hristiyan köylüleri (Rusya, Sırbistan ve Karadağ'ın desteğiyle)","Christian peasants of Herzegovina and Bosnia (backed by Russia, Serbia and Montenegro)",https://islamansiklopedisi.org.tr/bosna-hersek
+196,Bulgar Nisan Ayaklanması,April Uprising (Bulgaria),revolt,isyan,1876,32,Abdülaziz,Abdulaziz,,,Bulgar ihtilal cemiyetleri,Bulgarian revolutionary committees,https://islamansiklopedisi.org.tr/bulgaristan
+272,Osmanlı-Sırp ve Karadağ savaşı (1876),Serbian–Ottoman and Montenegrin–Ottoman wars (1876),battle,savaş,1876,33,V. Murad,Murad V,43.53,21.7,Sırbistan Prensliği,Principality of Serbia,https://islamansiklopedisi.org.tr/ayastefanos-antlasmasi
+107,Plevne Savunması,Siege of Plevna,siege,kuşatma,1877,34,II. Abdülhamid,Abdulhamid II,43.42,24.62,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/plevne-muharebeleri
+273,Şıpka Geçidi muharebeleri (1877),Battles of Shipka Pass,battle,savaş,1877,34,II. Abdülhamid,Abdulhamid II,42.75,25.32,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/doksanuc-harbi
+108,Berlin Antlaşması,Treaty of Berlin (1878),treaty,antlaşma,1878,34,II. Abdülhamid,Abdulhamid II,52.52,13.4,Rusya ve Avrupa devletleri,Russia and the European powers,https://islamansiklopedisi.org.tr/berlin-antlasmasi
+109,Kıbrıs Konvansiyonu,Cyprus Convention,treaty,antlaşma,1878,34,II. Abdülhamid,Abdulhamid II,41.01,28.98,,,https://islamansiklopedisi.org.tr/berlin-antlasmasi
+274,Ayastefanos Antlaşması,Treaty of San Stefano,treaty,antlaşma,1878,34,II. Abdülhamid,Abdulhamid II,40.96,28.82,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/ayastefanos-antlasmasi
+287,Çırağan Vakası (1878),Çırağan incident,revolt,isyan,1878,34,II. Abdülhamid,Abdulhamid II,,,Ali Suâvi ve taraftarları,Ali Suavi and his followers,https://islamansiklopedisi.org.tr/ciragan-vakasi
+110,İstanbul Antlaşması,Peace of Constantinople (1879),treaty,antlaşma,1879,34,II. Abdülhamid,Abdulhamid II,41.01,28.98,,,https://islamansiklopedisi.org.tr/berlin-antlasmasi
+111,Mısır'ın İngiliz işgali,Anglo-Egyptian War,event,olay,1882,34,II. Abdülhamid,Abdulhamid II,30.08,31.28,İngiltere,Britain,https://islamansiklopedisi.org.tr/misir
+197,Doğu Rumeli ayaklanması,Uprising in Eastern Rumelia,revolt,isyan,1885,34,II. Abdülhamid,Abdulhamid II,,,Doğu Rumeli Bulgarları ve Bulgaristan Prensliği,Bulgarians of Eastern Rumelia and the Principality of Bulgaria,https://islamansiklopedisi.org.tr/bulgaristan
+112,Yunanistan'la İstanbul Antlaşması,Treaty of Constantinople (1897),treaty,antlaşma,1897,34,II. Abdülhamid,Abdulhamid II,41.01,28.98,,,https://islamansiklopedisi.org.tr/yunanistan
+198,İlinden Ayaklanması,Ilinden Uprising,revolt,isyan,1903,34,II. Abdülhamid,Abdulhamid II,,,İç Makedon İhtilal Örgütü,Internal Macedonian Revolutionary Organization,https://islamansiklopedisi.org.tr/makedonya
+199,31 Mart Vakası,31 March Incident,revolt,isyan,1909,34,II. Abdülhamid,Abdulhamid II,,,4. Avcı Taburu ve İstanbul'daki öbür birliklerin askerleri,Soldiers of the 4th Rifle Battalion and other units in Istanbul,https://islamansiklopedisi.org.tr/otuzbir-mart-vakasi
+201,Yemen İsyanı (İmam Yahya),Yemeni revolt (Imam Yahya),revolt,isyan,1911,35,V. Mehmed,Mehmed V,,,İmam Yahya ve Zeydîler; Asîr'de Şeyh İdrîsî,Imam Yahya and the Zaydis; Sheikh al-Idrisi in Asir,https://islamansiklopedisi.org.tr/yemen
+113,Uşi Antlaşması,Treaty of Ouchy,treaty,antlaşma,1912,35,V. Mehmed,Mehmed V,46.51,6.63,İtalya Krallığı,Kingdom of Italy,https://islamansiklopedisi.org.tr/trablusgarp
+114,Kumanova,Battle of Kumanovo,battle,savaş,1912,35,V. Mehmed,Mehmed V,42.14,21.71,Sırbistan Krallığı,Kingdom of Serbia,https://islamansiklopedisi.org.tr/kumanova
+151,Kunfuda,Battle of Kunfuda Bay,naval battle,deniz savaşı,1912,35,V. Mehmed,Mehmed V,19.13,41.08,İtalya Krallığı,Kingdom of Italy,
+152,İmroz (Elli),Battle of Elli,naval battle,deniz savaşı,1912,35,V. Mehmed,Mehmed V,40.05,26.05,Yunanistan Krallığı,Kingdom of Greece,https://doi.org/10.37879/belleten.1980.717
+200,Arnavut isyanları (1908–1912),Albanian revolts (1908–1912),revolt,isyan,1912,35,V. Mehmed,Mehmed V,,,Arnavut dağlıları ve özerklik yanlıları,Albanian highlanders and supporters of autonomy,https://islamansiklopedisi.org.tr/arnavutluk
+275,Kırkkilise ve Lüleburgaz muharebeleri (1912),Battle of Lule Burgas,battle,savaş,1912,35,V. Mehmed,Mehmed V,41.73,27.22,Bulgaristan Krallığı,Kingdom of Bulgaria,https://islamansiklopedisi.org.tr/kirklareli
+115,Edirne'nin geri alınışı,Siege of Adrianople (1913),campaign,sefer,1913,35,V. Mehmed,Mehmed V,41.68,26.56,Bulgaristan Krallığı,Kingdom of Bulgaria,https://islamansiklopedisi.org.tr/balkan-savasi
+153,Mondros (Limni),Battle of Lemnos (1913),naval battle,deniz savaşı,1913,35,V. Mehmed,Mehmed V,39.85,25.35,Yunanistan Krallığı,Kingdom of Greece,https://doi.org/10.37879/belleten.1980.717
+116,Londra Antlaşması,Treaty of London (1913),treaty,antlaşma,1913,35,V. Mehmed,Mehmed V,51.51,-0.13,,,https://islamansiklopedisi.org.tr/balkan-savasi
+117,Bükreş Antlaşması,Treaty of Bucharest (1913),treaty,antlaşma,1913,35,V. Mehmed,Mehmed V,,,Balkan devletleri,Balkan states,https://islamansiklopedisi.org.tr/balkan-savasi
+118,İstanbul Antlaşması,Treaty of Constantinople (1913),treaty,antlaşma,1913,35,V. Mehmed,Mehmed V,41.01,28.98,Bulgaristan,Bulgaria,https://islamansiklopedisi.org.tr/balkan-savasi
+276,Yanya müdafaası (1912–1913),Battle of Bizani,siege,kuşatma,1913,35,V. Mehmed,Mehmed V,39.66,20.85,Yunanistan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/yanya
+277,Atina Antlaşması (1913),Treaty of Athens (1913),treaty,antlaşma,1913,35,V. Mehmed,Mehmed V,37.98,23.73,Yunanistan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/balkan-savasi
+288,Bâbıâli Baskını (1913),1913 Ottoman coup d'état,revolt,isyan,1913,35,V. Mehmed,Mehmed V,,,İttihat ve Terakki Cemiyeti,Committee of Union and Progress,https://islamansiklopedisi.org.tr/babiali-baskini
+154,Karadeniz Baskını,Black Sea raid,naval battle,deniz savaşı,1914,35,V. Mehmed,Mehmed V,44.6,33.5,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/birinci-dunya-savasi
+119,Almanya ile ittifak antlaşması,German–Ottoman alliance,treaty,antlaşma,1914,35,V. Mehmed,Mehmed V,41.01,28.98,,,https://islamansiklopedisi.org.tr/birinci-dunya-savasi
+278,Sarıkamış Harekâtı (1914–1915),Battle of Sarikamish,battle,savaş,1914,35,V. Mehmed,Mehmed V,40.33,42.59,Rusya İmparatorluğu,Russian Empire,https://islamansiklopedisi.org.tr/birinci-dunya-savasi
+120,Çanakkale Savaşı,Gallipoli campaign,battle,savaş,1915,35,V. Mehmed,Mehmed V,40.15,26.4,"İtilaf Devletleri (İngiltere, Fransa, ANZAC)","Entente Powers (Britain, France, ANZAC)",https://islamansiklopedisi.org.tr/canakkale-muharebeleri
+155,18 Mart Çanakkale Deniz Zaferi,Naval operations in the Dardanelles campaign,naval battle,deniz savaşı,1915,35,V. Mehmed,Mehmed V,40.1,26.38,"İtilaf Devletleri (İngiltere, Fransa)","Entente Powers (Britain, France)",https://islamansiklopedisi.org.tr/canakkale-muharebeleri
+279,Birinci Kanal Harekâtı (1915),Raid on the Suez Canal,battle,savaş,1915,35,V. Mehmed,Mehmed V,30.6,32.27,Birleşik Krallık,United Kingdom,https://islamansiklopedisi.org.tr/birinci-dunya-savasi
+121,Kût'ül Amâre,Siege of Kut,siege,kuşatma,1916,35,V. Mehmed,Mehmed V,32.51,45.82,İngiltere,Britain,https://islamansiklopedisi.org.tr/kutulamare
+202,Arap İsyanı,Arab Revolt,revolt,isyan,1916,35,V. Mehmed,Mehmed V,21.42,39.83,Mekke Emîri Şerîf Hüseyin (İngiltere'nin desteğiyle),"Sharif Hussein, Emir of Mecca (backed by Britain)",https://islamansiklopedisi.org.tr/serif-huseyin
+280,Filistin cephesi ve Kudüs'ün kaybı (1917),Battle of Jerusalem,battle,savaş,1917,35,V. Mehmed,Mehmed V,31.78,35.22,Birleşik Krallık,United Kingdom,https://islamansiklopedisi.org.tr/birinci-dunya-savasi
+156,İmroz Baskını,Battle of Imbros,naval battle,deniz savaşı,1918,35,V. Mehmed,Mehmed V,40.2,25.85,Birleşik Krallık,United Kingdom,https://dergipark.org.tr/tr/pub/canakkalearastirmalari/article/52890
+122,Mondros Mütarekesi,Armistice of Mudros,treaty,antlaşma,1918,36,VI. Mehmed,Mehmed VI,39.87,25.26,İtilaf Devletleri,Entente Powers,https://islamansiklopedisi.org.tr/mondros-mutarekesi
+123,Sevr Antlaşması,Treaty of Sèvres,treaty,antlaşma,1920,36,VI. Mehmed,Mehmed VI,48.82,2.21,İtilaf Devletleri,Entente Powers,https://islamansiklopedisi.org.tr/sevr-antlasmasi
+281,Erzurum ve Sivas kongreleri (1919),Sivas Congress,event,olay,1919,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,,,,,https://islamansiklopedisi.org.tr/milli-mucadele
+289,Anzavur İsyanı (1919–1920),Anzavur revolt,revolt,isyan,1919,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,,,Anzavur Ahmed ve taraftarları,Anzavur Ahmed and his followers,https://islamansiklopedisi.org.tr/milli-mucadele
+282,Gümrü Antlaşması,Treaty of Alexandropol,treaty,antlaşma,1920,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,40.79,43.85,Ermenistan Cumhuriyeti,Republic of Armenia,https://islamansiklopedisi.org.tr/milli-mucadele
+290,Çerkez Ethem'in ayaklanması (1920–1921),Çerkes Ethem,revolt,isyan,1920,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,,,Çerkez Ethem ve kardeşleri,Çerkez Ethem and his brothers,https://islamansiklopedisi.org.tr/cerkez-ethem
+124,Sakarya Savaşı,Battle of the Sakarya,battle,savaş,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,39.6,31.8,Yunanistan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/milli-mucadele
+125,Moskova Antlaşması,Treaty of Moscow (1921),treaty,antlaşma,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,55.75,37.62,Sovyet Rusya,Soviet Russia,https://islamansiklopedisi.org.tr/milli-mucadele
+126,Kars Antlaşması,Treaty of Kars,treaty,antlaşma,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,40.6,43.1,Sovyet Kafkas cumhuriyetleri,Soviet Caucasian republics,https://islamansiklopedisi.org.tr/kars
+127,Ankara İtilâfnamesi,Treaty of Ankara (1921),treaty,antlaşma,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,39.93,32.85,,,https://islamansiklopedisi.org.tr/milli-mucadele
+283,Birinci ve İkinci İnönü muharebeleri (1921),Second Battle of İnönü,battle,savaş,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,39.82,30.13,Yunan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/milli-mucadele
+284,Kütahya-Eskişehir muharebeleri (1921),Battle of Kütahya–Eskişehir,battle,savaş,1921,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,39.78,30.52,Yunan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/milli-mucadele
+128,Büyük Taarruz,Great Offensive,battle,savaş,1922,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,38.82,29.95,Yunanistan Krallığı,Kingdom of Greece,https://islamansiklopedisi.org.tr/milli-mucadele
+129,Mudanya Mütarekesi,Armistice of Mudanya,treaty,antlaşma,1922,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,40.38,28.88,,,https://islamansiklopedisi.org.tr/mudanya-mutarekesi
+130,Lozan Antlaşması,Treaty of Lausanne,treaty,antlaşma,1923,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,,,"İtilaf Devletleri (İngiltere, Fransa, İtalya, Yunanistan)","Allied Powers (Britain, France, Italy, Greece)",https://islamansiklopedisi.org.tr/lozan-antlasmasi
+131,Balkan Antantı,Balkan Pact,treaty,antlaşma,1934,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,37.98,23.73,"Yunanistan, Romanya, Yugoslavya","Greece, Romania, Yugoslavia",https://islamansiklopedisi.org.tr/mustafa-kemal-ataturk
+132,Montrö Boğazlar Sözleşmesi,Montreux Convention Regarding the Regime of the Straits,treaty,antlaşma,1936,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,46.43,6.91,,,https://islamansiklopedisi.org.tr/montro-bogazlar-sozlesmesi
+133,Sadabad Paktı,Treaty of Saadabad,treaty,antlaşma,1937,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,35.81,51.42,"İran, Irak, Afganistan","Iran, Iraq, Afghanistan",https://islamansiklopedisi.org.tr/sadabad-pakti
+134,Hatay'ın katılımı,Hatay dispute,event,olay,1939,,Mustafa Kemal Atatürk,Mustafa Kemal Atatürk,36.2,36.16,Fransa (Suriye manda yönetimi),France (Syrian mandate),https://islamansiklopedisi.org.tr/antakya

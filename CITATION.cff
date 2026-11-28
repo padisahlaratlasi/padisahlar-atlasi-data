@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Padişahlar Atlası / Atlas of the Ottoman Sultans: territorial changes 1299–1938"
+authors:
+  - family-names: "Öngel"
+    given-names: "Oğuz Emre"
+    orcid: "https://orcid.org/0009-0008-7464-5596"
+version: "1.20261128"
+doi: "10.5281/zenodo.24258906"
+date-released: 2026-11-28
+url: "https://padisahlaratlasi.com"
+license: CC-BY-4.0
+keywords:
+  - "Ottoman Empire"
+  - "Osmanlı Devleti"
+  - "historical geography"
+  - "territorial change"
+  - "historical GIS"
+  - "borders"
+  - "sultans"
+  - "padişahlar"
+  - "land area"
+  - "treaties"
+  - "battles"
+  - "TDV İslâm Ansiklopedisi"
+abstract: "The data were compiled from the TDV İslâm Ansiklopedisi and academic works with the assistance of an AI model (Claude, Anthropic) and reviewed by the author. Every territorial change carries its source link, so each record can be checked independently. Year-by-year land territory of the Ottoman state (1299–1922) and the Republic of Turkey to 1939, modelled as 125 historical regions. 282 dated territorial changes, each linked to the reign, the battle or treaty behind it and a source (mainly TDV İslâm Ansiklopedisi); total area per year; region geometry (GeoJSON); 289 battles, treaties and revolts; 40 reigns."
